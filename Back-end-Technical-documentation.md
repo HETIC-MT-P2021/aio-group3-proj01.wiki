@@ -22,7 +22,7 @@ Elixir is a functional programming language built on the Erlang VM and inspired 
 ![Phoenix framework's logo](https://raw.githubusercontent.com/phoenixframework/phoenix/master/priv/static/phoenix.png)
 # Phoenix Framework
 
-Phoenix is a must when diving into web app's with Elixirlang. It eases the development process with its full featured CLI compared to previous framework that we used this was our new Symfony.
+Phoenix is a must when diving into web app's with Elixirlang. It eases the development process with its full featured CLI compared to previous framework that we used it was our new Symfony.
 
 Phoenix allows you to manage a huge number of parallel requests which is perfect for creating high capacity APIs. It can handle nearly 2 million request asynchronously for one single application instance. This is also possible thanks to CowBoy, the HTTP server integrated, developed in Erlang which works as if each incoming request had its own dedicated HTTP mini-server. 
 

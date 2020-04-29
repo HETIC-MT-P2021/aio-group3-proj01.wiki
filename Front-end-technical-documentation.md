@@ -2,7 +2,6 @@
 
 # ELM
 
----
 
 Elm is a domain-specific programming language for declaratively creating web browser-based graphical user interfaces initially designed by Evan Czaplicki in 2012.
 
